@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="g1" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0L0 0 0 48" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="bg1" cx="28%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#1A0A00" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#050A0A" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="aura1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F46B00" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F46B00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF9500" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FF9500" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow1" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softblur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="14"/>
+    </filter>
+    <filter id="nodeGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base -->
+  <rect width="1200" height="630" fill="url(#bg1)"/>
+  <rect width="1200" height="630" fill="url(#g1)"/>
+
+  <!-- Background glow blobs -->
+  <ellipse cx="340" cy="260" rx="320" ry="260" fill="url(#aura1)" filter="url(#softblur)"/>
+  <ellipse cx="880" cy="400" rx="260" ry="200" fill="url(#aura2)" filter="url(#softblur)"/>
+
+  <!-- Neural network edges (background layer) -->
+  <!-- Left cluster connections -->
+  <line x1="180" y1="160" x2="310" y2="220" stroke="#F46B00" stroke-opacity="0.18" stroke-width="1.2"/>
+  <line x1="180" y1="160" x2="260" y2="310" stroke="#F46B00" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="180" y1="160" x2="140" y2="280" stroke="#FF9500" stroke-opacity="0.10" stroke-width="1"/>
+  <line x1="310" y1="220" x2="260" y2="310" stroke="#F46B00" stroke-opacity="0.15" stroke-width="1.2"/>
+  <line x1="310" y1="220" x2="420" y2="180" stroke="#F46B00" stroke-opacity="0.20" stroke-width="1.5"/>
+  <line x1="140" y1="280" x2="260" y2="310" stroke="#FF9500" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="140" y1="280" x2="100" y2="380" stroke="#FF9500" stroke-opacity="0.10" stroke-width="1"/>
+  <line x1="260" y1="310" x2="100" y2="380" stroke="#F46B00" stroke-opacity="0.08" stroke-width="1"/>
+  <line x1="260" y1="310" x2="310" y2="420" stroke="#F46B00" stroke-opacity="0.14" stroke-width="1.2"/>
+  <line x1="100" y1="380" x2="180" y2="470" stroke="#FF9500" stroke-opacity="0.10" stroke-width="1"/>
+
+  <!-- Center hub connections -->
+  <line x1="420" y1="180" x2="560" y2="200" stroke="#F46B00" stroke-opacity="0.22" stroke-width="1.5"/>
+  <line x1="420" y1="180" x2="500" y2="315" stroke="#F46B00" stroke-opacity="0.18" stroke-width="1.2"/>
+  <line x1="310" y1="420" x2="500" y2="315" stroke="#F46B00" stroke-opacity="0.15" stroke-width="1.2"/>
+  <line x1="310" y1="420" x2="430" y2="490" stroke="#F46B00" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="500" y1="315" x2="560" y2="200" stroke="#F46B00" stroke-opacity="0.25" stroke-width="1.8"/>
+  <line x1="500" y1="315" x2="430" y2="490" stroke="#F46B00" stroke-opacity="0.14" stroke-width="1"/>
+  <line x1="500" y1="315" x2="640" y2="340" stroke="#F46B00" stroke-opacity="0.20" stroke-width="1.5"/>
+  <line x1="560" y1="200" x2="700" y2="170" stroke="#F46B00" stroke-opacity="0.18" stroke-width="1.2"/>
+  <line x1="560" y1="200" x2="640" y2="340" stroke="#F46B00" stroke-opacity="0.22" stroke-width="1.5"/>
+  <line x1="640" y1="340" x2="700" y2="170" stroke="#F46B00" stroke-opacity="0.16" stroke-width="1.2"/>
+  <line x1="640" y1="340" x2="760" y2="300" stroke="#F46B00" stroke-opacity="0.20" stroke-width="1.5"/>
+  <line x1="640" y1="340" x2="720" y2="460" stroke="#F46B00" stroke-opacity="0.14" stroke-width="1"/>
+  <line x1="430" y1="490" x2="580" y2="510" stroke="#FF9500" stroke-opacity="0.10" stroke-width="1"/>
+
+  <!-- Right cluster connections -->
+  <line x1="700" y1="170" x2="840" y2="140" stroke="#F46B00" stroke-opacity="0.16" stroke-width="1.2"/>
+  <line x1="700" y1="170" x2="760" y2="300" stroke="#F46B00" stroke-opacity="0.20" stroke-width="1.5"/>
+  <line x1="760" y1="300" x2="840" y2="140" stroke="#F46B00" stroke-opacity="0.14" stroke-width="1"/>
+  <line x1="760" y1="300" x2="900" y2="280" stroke="#F46B00" stroke-opacity="0.18" stroke-width="1.5"/>
+  <line x1="760" y1="300" x2="840" y2="420" stroke="#F46B00" stroke-opacity="0.14" stroke-width="1"/>
+  <line x1="720" y1="460" x2="840" y2="420" stroke="#F46B00" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="720" y1="460" x2="580" y2="510" stroke="#FF9500" stroke-opacity="0.10" stroke-width="1"/>
+  <line x1="840" y1="140" x2="960" y2="180" stroke="#F46B00" stroke-opacity="0.14" stroke-width="1"/>
+  <line x1="900" y1="280" x2="960" y2="180" stroke="#F46B00" stroke-opacity="0.18" stroke-width="1.2"/>
+  <line x1="900" y1="280" x2="960" y2="380" stroke="#F46B00" stroke-opacity="0.14" stroke-width="1"/>
+  <line x1="840" y1="420" x2="960" y2="380" stroke="#F46B00" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="960" y1="180" x2="1060" y2="240" stroke="#F46B00" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="960" y1="380" x2="1060" y2="340" stroke="#F46B00" stroke-opacity="0.10" stroke-width="1"/>
+
+  <!-- Bright signal pulse lines (on top of base edges) -->
+  <line x1="500" y1="315" x2="640" y2="340" stroke="#F46B00" stroke-opacity="0.55" stroke-width="2">
+    <animate attributeName="stroke-opacity" values="0.55;0.05;0.55" dur="3s" repeatCount="indefinite"/>
+  </line>
+  <line x1="560" y1="200" x2="640" y2="340" stroke="#FF9500" stroke-opacity="0.45" stroke-width="1.8">
+    <animate attributeName="stroke-opacity" values="0.05;0.45;0.05" dur="4.5s" repeatCount="indefinite"/>
+  </line>
+  <line x1="760" y1="300" x2="900" y2="280" stroke="#F46B00" stroke-opacity="0.50" stroke-width="2">
+    <animate attributeName="stroke-opacity" values="0.10;0.50;0.10" dur="3.8s" repeatCount="indefinite"/>
+  </line>
+  <line x1="310" y1="220" x2="420" y2="180" stroke="#FF9500" stroke-opacity="0.40" stroke-width="1.8">
+    <animate attributeName="stroke-opacity" values="0.40;0.05;0.40" dur="5.2s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Nodes: plain (dim) -->
+  <circle cx="180" cy="160" r="4.5" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.35"/>
+  <circle cx="140" cy="280" r="4" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.25"/>
+  <circle cx="100" cy="380" r="3.5" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.20"/>
+  <circle cx="180" cy="470" r="4" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.20"/>
+  <circle cx="310" cy="420" r="5" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.30"/>
+  <circle cx="430" cy="490" r="4" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.22"/>
+  <circle cx="580" cy="510" r="4" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.20"/>
+  <circle cx="420" cy="180" r="6" fill="#3A1800" stroke="#F46B00" stroke-width="1.2" stroke-opacity="0.40"/>
+  <circle cx="700" cy="170" r="5.5" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.35"/>
+  <circle cx="840" cy="140" r="5" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.28"/>
+  <circle cx="840" cy="420" r="5.5" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.32"/>
+  <circle cx="720" cy="460" r="4.5" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.28"/>
+  <circle cx="960" cy="180" r="4.5" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.22"/>
+  <circle cx="960" cy="380" r="4.5" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.22"/>
+  <circle cx="1060" cy="240" r="4" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.18"/>
+  <circle cx="1060" cy="340" r="4" fill="#3A1800" stroke="#F46B00" stroke-width="1" stroke-opacity="0.18"/>
+
+  <!-- Nodes: accent (glowing orange) -->
+  <circle cx="310" cy="220" r="7" fill="#FF6000" fill-opacity="0.15" stroke="none" filter="url(#nodeGlow)"/>
+  <circle cx="310" cy="220" r="5.5" fill="#F46B00" fill-opacity="0.9"/>
+
+  <circle cx="260" cy="310" r="6" fill="#FF6000" fill-opacity="0.12" stroke="none" filter="url(#nodeGlow)"/>
+  <circle cx="260" cy="310" r="4.5" fill="#F46B00" fill-opacity="0.8"/>
+
+  <!-- Main hub -->
+  <circle cx="500" cy="315" r="24" fill="#F46B00" fill-opacity="0.08" stroke="none" filter="url(#nodeGlow)"/>
+  <circle cx="500" cy="315" r="14" fill="#1A0800"/>
+  <circle cx="500" cy="315" r="14" fill="none" stroke="#F46B00" stroke-width="2" stroke-opacity="0.8"/>
+  <circle cx="500" cy="315" r="8" fill="#F46B00" fill-opacity="0.9"/>
+  <!-- Hub inner ring animation -->
+  <circle cx="500" cy="315" r="20" fill="none" stroke="#F46B00" stroke-width="1" stroke-opacity="0.3">
+    <animate attributeName="r" values="14;24;14" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.4;0;0.4" dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="560" cy="200" r="18" fill="#F46B00" fill-opacity="0.08" stroke="none" filter="url(#nodeGlow)"/>
+  <circle cx="560" cy="200" r="10" fill="#1A0800"/>
+  <circle cx="560" cy="200" r="10" fill="none" stroke="#F46B00" stroke-width="1.5" stroke-opacity="0.7"/>
+  <circle cx="560" cy="200" r="5.5" fill="#F46B00" fill-opacity="0.9"/>
+
+  <circle cx="640" cy="340" r="20" fill="#F46B00" fill-opacity="0.10" stroke="none" filter="url(#nodeGlow)"/>
+  <circle cx="640" cy="340" r="11" fill="#1A0800"/>
+  <circle cx="640" cy="340" r="11" fill="none" stroke="#F46B00" stroke-width="1.5" stroke-opacity="0.7"/>
+  <circle cx="640" cy="340" r="6" fill="#F46B00" fill-opacity="0.9"/>
+
+  <circle cx="760" cy="300" r="16" fill="#F46B00" fill-opacity="0.09" stroke="none" filter="url(#nodeGlow)"/>
+  <circle cx="760" cy="300" r="9" fill="#1A0800"/>
+  <circle cx="760" cy="300" r="9" fill="none" stroke="#F46B00" stroke-width="1.5" stroke-opacity="0.65"/>
+  <circle cx="760" cy="300" r="5" fill="#F46B00" fill-opacity="0.9"/>
+
+  <circle cx="900" cy="280" r="14" fill="#F46B00" fill-opacity="0.08" stroke="none" filter="url(#nodeGlow)"/>
+  <circle cx="900" cy="280" r="8" fill="#1A0800"/>
+  <circle cx="900" cy="280" r="8" fill="none" stroke="#F46B00" stroke-width="1.5" stroke-opacity="0.55"/>
+  <circle cx="900" cy="280" r="4.5" fill="#F46B00" fill-opacity="0.85"/>
+
+  <!-- Text: category badge -->
+  <rect x="48" y="48" width="160" height="34" rx="17" fill="#F46B00" fill-opacity="0.14" stroke="#F46B00" stroke-width="1" stroke-opacity="0.35"/>
+  <text x="128" y="70" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F46B00" fill-opacity="0.9" text-anchor="middle" letter-spacing="0.5">AI &amp; Engineering</text>
+
+  <!-- Main title -->
+  <text x="48" y="160" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="800" fill="#FFFFFF" fill-opacity="0.96" letter-spacing="-1.5">LLMs in Enterprise</text>
+  <text x="48" y="222" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="800" fill="#FFFFFF" fill-opacity="0.96" letter-spacing="-1.5">Software</text>
+  <text x="48" y="270" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="400" fill="#8BA5A5" fill-opacity="0.85" letter-spacing="-0.3">Beyond the Chatbot Hype</text>
+
+  <!-- Subtitle underline accent -->
+  <rect x="48" y="285" width="280" height="2" rx="1" fill="#F46B00" fill-opacity="0.55"/>
+
+  <!-- Code snippet decoration (bottom left) -->
+  <rect x="48" y="460" width="340" height="110" rx="12" fill="#0D1A1A" fill-opacity="0.85" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="48" y="460" width="340" height="28" rx="12" fill="#0A1414"/>
+  <rect x="48" y="476" width="340" height="12" rx="0" fill="#0A1414"/>
+  <circle cx="72" cy="474" r="5" fill="#F87171" fill-opacity="0.7"/>
+  <circle cx="90" cy="474" r="5" fill="#F59E0B" fill-opacity="0.7"/>
+  <circle cx="108" cy="474" r="5" fill="#6DC54A" fill-opacity="0.7"/>
+  <text x="68" y="508" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" fill="#6DC54A" fill-opacity="0.9">const</text>
+  <text x="108" y="508" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" fill="#FFFFFF" fill-opacity="0.7"> agent =</text>
+  <text x="68" y="528" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" fill="#F46B00" fill-opacity="0.85">  new LLMAgent</text>
+  <text x="190" y="528" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" fill="#FFFFFF" fill-opacity="0.5">({ model,</text>
+  <text x="68" y="548" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" fill="#60A5FA" fill-opacity="0.8">    tools</text>
+  <text x="116" y="548" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" fill="#FFFFFF" fill-opacity="0.5">, context });</text>
+
+  <!-- Meta info -->
+  <text x="48" y="590" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#546E7A" letter-spacing="0.3">FasDavTek  ·  10 min read  ·  March 2025</text>
+
+  <!-- Right side: floating data cards -->
+  <rect x="780" y="60" width="200" height="68" rx="12" fill="#0D1A1A" fill-opacity="0.9" stroke="rgba(244,107,0,0.22)" stroke-width="1"/>
+  <text x="800" y="88" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#546E7A">Accuracy Rate</text>
+  <text x="800" y="114" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#F46B00">94.7%</text>
+  <text x="908" y="114" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#6DC54A">+12%</text>
+
+  <rect x="1000" y="100" width="160" height="60" rx="12" fill="#0D1A1A" fill-opacity="0.9" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="1020" y="126" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#546E7A">Tokens/sec</text>
+  <text x="1020" y="150" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">2,840</text>
+
+  <rect x="820" y="520" width="220" height="60" rx="12" fill="#0D1A1A" fill-opacity="0.9" stroke="rgba(244,107,0,0.18)" stroke-width="1"/>
+  <text x="840" y="546" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#546E7A">RAG Pipeline</text>
+  <text x="840" y="568" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F46B00">pgvector + Claude AI</text>
+
+  <!-- Edge fade overlay (bottom) -->
+  <defs>
+    <linearGradient id="fadeBottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="70%" stop-color="#050A0A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050A0A" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#fadeBottom)"/>
+</svg>

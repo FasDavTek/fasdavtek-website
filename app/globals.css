@@ -1,0 +1,228 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-base: #050A0A;
+  --color-bg-surface: #0D1515;
+  --color-bg-elevated: #152020;
+  --color-bg-border: #1E2D2D;
+
+  --color-brand-orange: #F46B00;
+  --color-brand-green: #6DC54A;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #B0BEC5;
+  --color-text-muted: #546E7A;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Sora', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #050A0A;
+  color: #FFFFFF;
+  font-family: var(--font-inter, 'Inter', system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  /* Global dot-grid texture */
+  background-image:
+    radial-gradient(rgba(255,255,255,0.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+  /* Fade the dot grid from centre (less density at bottom) */
+  background-attachment: fixed;
+}
+
+/* Apply loaded fonts globally */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sora, 'Sora', system-ui, sans-serif);
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #050A0A; }
+::-webkit-scrollbar-thumb { background: #1E2D2D; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #546E7A; }
+
+.glass {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-strong {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #F46B00 0%, #6DC54A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-border {
+  position: relative;
+}
+.gradient-border::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  background: linear-gradient(135deg, #F46B00, #6DC54A);
+  border-radius: inherit;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  -webkit-mask-composite: xor;
+  pointer-events: none;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-track {
+  animation: marquee 35s linear infinite;
+}
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+.section {
+  padding: 7.5rem 0;
+}
+@media (max-width: 768px) {
+  .section { padding: 5rem 0; }
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #F46B00;
+  color: white;
+  font-weight: 600;
+  padding: 0.875rem 2rem;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 0.9375rem;
+  font-family: inherit;
+}
+.btn-primary:hover {
+  background: #FF7A1A;
+  box-shadow: 0 0 30px rgba(244, 107, 0, 0.4);
+  transform: translateY(-2px);
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  color: #B0BEC5;
+  font-weight: 500;
+  padding: 0.875rem 2rem;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+  border: 1px solid #1E2D2D;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 0.9375rem;
+  font-family: inherit;
+}
+.btn-ghost:hover {
+  border-color: #F46B00;
+  color: #F46B00;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.375rem 0.875rem;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+.chip-orange {
+  background: rgba(244, 107, 0, 0.12);
+  border: 1px solid rgba(244, 107, 0, 0.25);
+  color: #F46B00;
+}
+.chip-green {
+  background: rgba(109, 197, 74, 0.12);
+  border: 1px solid rgba(109, 197, 74, 0.25);
+  color: #6DC54A;
+}
+.chip-neutral {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #B0BEC5;
+}
+
+input:focus, textarea:focus {
+  outline: 2px solid #F46B00;
+  outline-offset: 2px;
+}
+
+/* ── Section background patterns ─────────────────────────────────────── */
+
+/* Fine cross/plus grid — used on Stats, Services */
+.pattern-grid {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.028) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Diagonal hatching — used on CaseStudies */
+.pattern-diagonal {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255,255,255,0.018) 0px,
+    rgba(255,255,255,0.018) 1px,
+    transparent 1px,
+    transparent 18px
+  );
+}
+
+/* Larger dot grid — used on About, BlogPreview */
+.pattern-dots {
+  background-image: radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Micro cross at corners of cells — used on Contact */
+.pattern-cross {
+  background-image:
+    radial-gradient(rgba(255,255,255,0.05) 1.5px, transparent 1.5px),
+    radial-gradient(rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 32px 32px, 16px 16px;
+  background-position: 0 0, 8px 8px;
+}
+
+/* Fade mask so the pattern never competes with text — apply on the inner wrapper */
+.pattern-fade {
+  mask-image: radial-gradient(ellipse 85% 75% at 50% 50%, black 40%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 50%, black 40%, transparent 100%);
+}
